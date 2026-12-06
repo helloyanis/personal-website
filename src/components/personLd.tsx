@@ -9,7 +9,7 @@ const personLd = {
     image: "https://xn--3s8h30f.ws/assets/images/profile.svg",
     sameAs: [
       "https://github.com/helloyanis",
-      "https://furries.club/@helloyanis",
+      "https://meow.social/@helloyanis",
       "https://addons.mozilla.org/user/17521637"
     ]
   }

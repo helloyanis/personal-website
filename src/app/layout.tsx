@@ -58,7 +58,8 @@ export default async function RootLayout({
         <link rel="alternate" hrefLang="en" href="https://xn--3s8h30f.ws" />
         <Navbar />
         <FairyDustCursor />
-        <Link rel="me" href="https://furries.club/@helloyanis" className="hidden">Mastodon</Link>
+        <Link rel="me" href="https://meow.social/@helloyanis" className="hidden">Mastodon</Link>
+        <Link rel="me" href="https://furries.club/@helloyanis" className="hidden">Mastodon (old account)</Link>
         <Link rel="me" href="https://github.com/helloyanis" className="hidden">GitHub</Link>
         {children}
         <AnalyticsAlert shouldLoadAnalytics={shouldLoadAnalytics} />
