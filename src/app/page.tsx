@@ -7,6 +7,7 @@ import Card from '../components/card';
 import ReposList from '../components/reposList';
 import FeaturedProject from '@/components/featuredProject';
 import Image from 'next/image';
+import AvbBanner from "@/components/avbBanner";
 
 export default function Home() {
   const { t, ready } = useTranslation();
@@ -33,7 +34,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen py-2">
-      
+      <AvbBanner></AvbBanner>
       <Card>
         <Image
           src="/assets/images/profile.svg"
